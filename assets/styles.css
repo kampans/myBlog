@@ -6,3 +6,8 @@ body {
     background-color: #eee8e8;
     padding: 20px;
 }
+
+#snapshot {
+    width: 40%;
+    height: auto;
+}
