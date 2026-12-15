@@ -7,6 +7,7 @@ color palette
 #3084c5
 */
 
+
 nav {
     margin-top: 0px;
     background-color: #9de5e7;
@@ -37,6 +38,10 @@ footer {
     padding: 20px;
     align-items: center;
     text-align: center; 
+    display: flex;
+    flex-direction: column;
+    margin-top: auto; /* Pushes the footer to the bottom of the page */
+    flex: 0 0 auto;
 }
 
 footer p {
@@ -61,7 +66,10 @@ body {
     background-color: #caf6f7;
     margin: 0px;
     padding: 0px;
-    align-items: center;
+    align-items: stretch; /* footer fix */
+    display: flex; /* footer fix */
+    flex-direction: column; /* footer fix */
+    min-height: 100vh; /* footer fix */
 }
 
 header {
@@ -91,5 +99,10 @@ article:hover {
 
 #snapshot {
     width: 1000px;
+    height: auto;
+}
+
+#cat-exploding {
+    width: 500px;
     height: auto;
 }
