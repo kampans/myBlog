@@ -1,32 +1,65 @@
-p {
-    text-align: justify;
-}
+/*
+color palette
+#ffffff, 
+#caf6f7, 
+#9de5e7, 
+#47b3d7, 
+#3084c5
+*/
 
 nav {
-    margin-bottom: 20px;
-    background-color: #f0f0f0;
+    margin-top: 0px;
+    background-color: #9de5e7;
+    color: #3084c5;
+    padding-top: 10px;
+    align-items: center;
+    text-align: center; 
+}
+
+footer {
+    margin-top: 20px;
+    background-color: #9de5e7;
+    color: #3084c5;
+    align-items: center;
+    text-align: center; 
+}
+
+footer p {
+    margin: 0px;
+    padding: 10px;
+    text-align: center;
 }
 
 a:link, a:visited {
-    color: #333;
+    color: #3084c5;
     text-decoration: none;
     padding: 5px;
-    display: inline-block;
 }
 
 body {
     font-family: 'Font Name', sans-serif;
-    background-color: #eee8e8;
-    padding: 20px;
+    background-color: #caf6f7;
+    margin: 0px;
+    padding: 0px;
+}
+
+header {
+    background-color: #9de5e7;
+    padding: 5px;
+    text-align: center;
+    color: #3084c5;
 }
 
 article {
     background-color: #fff;
     padding: 20px;
+    margin: 20px;
     margin-bottom: 20px;
     border-radius: 5px;
+    border-style: outset;
     box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
     width: fit-content;
+    display: inline-block;
 }
 
 #snapshot {
