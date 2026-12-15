@@ -97,6 +97,20 @@ article:hover {
     transition: transform 320ms ease;
 }
 
+button {
+    background-color: #47b3d7;
+    width: fit-content;
+    color: #fff;
+    margin-left: 20px;
+    margin-bottom: 10px;
+    padding: 5px;
+    border-radius: 3px;
+    font-weight: bold;
+    text-align: left;
+    border: none;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
 #id-opinion {
     background-color: #47b3d7;
     width: fit-content;
@@ -105,7 +119,6 @@ article:hover {
     border-radius: 3px;
     font-weight: bold;
     text-align: left;
-
 }
 
 #snapshot {
