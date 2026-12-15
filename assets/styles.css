@@ -11,15 +11,30 @@ nav {
     margin-top: 0px;
     background-color: #9de5e7;
     color: #3084c5;
-    padding-top: 10px;
+    padding: 20px;
+    font-size: 20px;
     align-items: center;
-    text-align: center; 
+    font-weight: bold;
+    display: flex;
+}
+
+nav a {
+    margin: 0px;
+    padding: 10px;
+    text-align: center;
+    transition: transform 320ms ease;
+}
+
+nav a:hover {
+    transform: translateY(-1px) scale(1.008);
+
 }
 
 footer {
     margin-top: 20px;
     background-color: #9de5e7;
     color: #3084c5;
+    padding: 20px;
     align-items: center;
     text-align: center; 
 }
@@ -28,6 +43,11 @@ footer p {
     margin: 0px;
     padding: 10px;
     text-align: center;
+}
+
+footer p:hover {
+    transform: translateY(-1px) scale(1.008);
+    transition: transform 320ms ease;
 }
 
 a:link, a:visited {
@@ -41,12 +61,14 @@ body {
     background-color: #caf6f7;
     margin: 0px;
     padding: 0px;
+    align-items: center;
 }
 
 header {
-    background-color: #9de5e7;
-    padding: 5px;
-    text-align: center;
+    background-color: #caf6f7;
+    padding-top: 20px;
+    padding-left: 20px;
+    text-align: none;
     color: #3084c5;
 }
 
@@ -56,13 +78,18 @@ article {
     margin: 20px;
     margin-bottom: 20px;
     border-radius: 5px;
-    border-style: outset;
+    border-style: none;
     box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
     width: fit-content;
-    display: inline-block;
+    align-items: center;
+}
+
+article:hover {
+    transform: translateY(-1px) scale(1.008);
+    transition: transform 320ms ease;
 }
 
 #snapshot {
-    width: 40%;
+    width: 1000px;
     height: auto;
 }
