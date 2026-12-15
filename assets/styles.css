@@ -97,6 +97,17 @@ article:hover {
     transition: transform 320ms ease;
 }
 
+#id-opinion {
+    background-color: #47b3d7;
+    width: fit-content;
+    color: #fff;
+    padding: 5px;
+    border-radius: 3px;
+    font-weight: bold;
+    text-align: left;
+
+}
+
 #snapshot {
     width: 1000px;
     height: auto;
