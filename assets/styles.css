@@ -90,6 +90,7 @@ article {
     box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
     width: fit-content;
     align-items: center;
+    display: inline-block;
 }
 
 article:hover {
@@ -126,11 +127,6 @@ button.opinion {
     box-shadow: 0 7px 0 #34849e;
 }
 
-button.opinion:active {
-    box-shadow: none;
-    transform: translateY(7px);
-}
-
 button.webdev {
     background-color: #d74747;
     width: fit-content;
@@ -144,7 +140,20 @@ button.webdev {
     box-shadow: 0 7px 0 #9e3434;
 }
 
-button.webdev:active {
+button.other {
+    background-color: #666666;
+    width: fit-content;
+    color: #fff;
+    margin-bottom: 10px;
+    padding: 5px;
+    border-radius: 3px;
+    font-weight: bold;
+    text-align: left;
+    border: none;
+    box-shadow: 0 7px 0 #3d3d3d;
+}
+
+button:active {
     box-shadow: none;
     transform: translateY(7px);
 }
