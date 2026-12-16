@@ -131,6 +131,17 @@ input, textarea {
     border-radius: 7px;
 }
 
+textarea {
+    resize: vertical;
+    min-height: 100px;
+    max-height: 300px;  /* caps how big it can get */
+}
+
+small {
+    font-style: italic;
+    color: grey;
+}
+
 input:focus, textarea:focus, select:focus{
     outline: none;
     border-bottom-color: #349430;
