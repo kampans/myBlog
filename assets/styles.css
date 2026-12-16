@@ -28,37 +28,55 @@ nav a {
 
 nav a:hover {
     transform: translateY(-1px) scale(1.008);
-
+    color: #133550;
 }
 
 footer {
-    margin-top: 20px;
     background-color: #9de5e7;
     color: #3084c5;
     padding: 20px;
-    align-items: center;
-    text-align: center; 
-    display: flex;
-    flex-direction: column;
-    margin-top: auto; /* Pushes the footer to the bottom of the page */
+    margin-top: auto; /* pushes footer to the bottom (needs body to be a flex column) */
     flex: 0 0 auto;
+
+    display: flex;
+    flex-direction: row; /* side by side */
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
 }
 
 footer p {
-    margin: 0px;
-    padding: 10px;
-    text-align: center;
+    margin: 0;
+    padding: 0;
     transition: transform 320ms ease;
+}
+
+footer a {
+    margin: 0;
+    padding: 0;
 }
 
 footer p:hover {
     transform: translateY(-1px) scale(1.008);
+    color: #133550;
 }
+
 
 a:link, a:visited {
     color: #3084c5;
     text-decoration: none;
-    padding: 5px;
+    padding: 5px; /* due to my bad coding this is needed */
+}
+
+footer a.footer-link {
+    padding: 1px; /* AI= actual intelligence? */
+    transition: transform 320ms ease;
+}
+
+footer a.footer-link:hover {
+    transform: translateY(-1px) scale(1.008);
+    color: #133550;
+    text-decoration: underline;
 }
 
 body {
@@ -74,7 +92,7 @@ body {
 
 header {
     background-color: #caf6f7;
-    padding-top: 20px;
+    padding-top: 15px;
     padding-left: 20px;
     text-align: none;
     color: #3084c5;
@@ -98,6 +116,12 @@ form {
     display: grid;
     padding: 5px;
     gap: 10px;
+}
+
+.footer-links {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
 }
 
 input, textarea {
