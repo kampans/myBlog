@@ -48,11 +48,11 @@ footer p {
     margin: 0px;
     padding: 10px;
     text-align: center;
+    transition: transform 320ms ease;
 }
 
 footer p:hover {
     transform: translateY(-1px) scale(1.008);
-    transition: transform 320ms ease;
 }
 
 a:link, a:visited {
@@ -91,6 +91,7 @@ article {
     width: fit-content;
     align-items: center;
     display: inline-block;
+    transition: transform 320ms ease;
 }
 
 form {
@@ -111,11 +112,8 @@ input:focus, textarea:focus {
     border-bottom-color: #349430;
 }
 
-
-
 article:hover {
     transform: translateY(-1px) scale(1.008);
-    transition: transform 320ms ease;
 }
 
 .filters {
