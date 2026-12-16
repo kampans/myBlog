@@ -97,18 +97,56 @@ article:hover {
     transition: transform 320ms ease;
 }
 
+.filters {
+    background-color: none;
+    display: flex;
+    gap: 10px;
+    margin-left: 20px;
+}
+
+button.opinion,
+button.webdev {
+    margin-left: 0; /* the container handles spacing now */
+}
+
 button {
+    display: inline-block;
+}
+
+button.opinion {
     background-color: #47b3d7;
     width: fit-content;
     color: #fff;
-    margin-left: 20px;
     margin-bottom: 10px;
     padding: 5px;
     border-radius: 3px;
     font-weight: bold;
     text-align: left;
     border: none;
-    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+    box-shadow: 0 7px 0 #34849e;
+}
+
+button.opinion:active {
+    box-shadow: none;
+    transform: translateY(7px);
+}
+
+button.webdev {
+    background-color: #d74747;
+    width: fit-content;
+    color: #fff;
+    margin-bottom: 10px;
+    padding: 5px;
+    border-radius: 3px;
+    font-weight: bold;
+    text-align: left;
+    border: none;
+    box-shadow: 0 7px 0 #9e3434;
+}
+
+button.webdev:active {
+    box-shadow: none;
+    transform: translateY(7px);
 }
 
 #id-opinion {
@@ -119,6 +157,18 @@ button {
     border-radius: 3px;
     font-weight: bold;
     text-align: left;
+    display: inline-block
+}
+
+#id-webdev {
+    background-color: #d74747;
+    width: fit-content;
+    color: #fff;
+    padding: 5px;
+    border-radius: 3px;
+    font-weight: bold;
+    text-align: left;
+    display: inline-block
 }
 
 #snapshot {
@@ -128,5 +178,10 @@ button {
 
 #cat-exploding {
     width: 500px;
+    height: auto;
+}
+
+#poop {
+    width: 300px;
     height: auto;
 }
