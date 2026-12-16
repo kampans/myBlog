@@ -93,6 +93,26 @@ article {
     display: inline-block;
 }
 
+form {
+    display: grid;
+    padding: 5px;
+    gap: 10px;
+}
+
+input, textarea {
+    padding: 10px;
+    border: none;
+    border-bottom: 4px solid #3084c5;
+    border-radius: 10px;
+}
+
+input:focus, textarea:focus {
+    outline: none;
+    border-bottom-color: #349430;
+}
+
+
+
 article:hover {
     transform: translateY(-1px) scale(1.008);
     transition: transform 320ms ease;
@@ -126,6 +146,29 @@ button.opinion {
     border: none;
     box-shadow: 0 7px 0 #34849e;
 }
+
+#submit {
+    background-color: #349430;
+    width: fit-content;
+    text-align: center;
+    color: #fff;
+    margin-top: 10px;
+    margin-bottom: 10px;
+    padding-left: 50px;
+    padding-right: 50px;
+    border-radius: 3px;
+    font-weight: bold;
+    text-align: left;
+    border: none;
+    box-shadow: 0 7px 0 #1f5f25;
+}
+
+#submit:active {
+    box-shadow: none;
+    transform: translateY(7px);
+
+}
+
 
 button.webdev {
     background-color: #d74747;

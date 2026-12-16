@@ -29,9 +29,27 @@
 
         <article>
             <h3>Contact Form</h3>
-            <p>For any quiries or if you want to hire me, please get in touch.</p>
-            <p>
-            </p>
+            <p>For any queries or if you want to hire me, please get in touch.</p>
+            <form>
+                <label for="name">Name</label>
+                <input id="name" name="name" autocomplete="name" placeholder="name" required>
+
+                <label for="email">Email</label>
+                <input id="email" name="email" autocomplete="email" placeholder="name@mail.com" required>
+
+                <label for="type">Type of Inquiry</label>
+                <select id="type" name="type">
+                    <option value="tu856/1">Help</option>
+                    <option value="tu856/2">I have an opinion</option>
+                    <option value="tu856/3">There is a problem</option>
+                    <option value="tu856/4">I just want to say hello</option>
+                </select>
+
+                <label for="message">Message</label>
+                <textarea id="message" name="message" rows="6" placeholder="where is my money?" required></textarea>
+
+                <button id="submit">Send</button>
+            </form>
         </article>
 
         <footer>
